@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "title": "An Cuce Ni Ft. Namenj",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/An_Cuce_Ni_Ft._Namenj.mp3",
+    "dur": 192,
+    "lang": "Hausa"
+  },
+  {
+    "id": 2,
+    "title": "Cele Lalata Remix Ft DJ Ab Ado Gwanja",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/Cele_Lalata_Remix_Ft_DJ_Ab_Ado_Gwanja.mp3",
+    "dur": 205,
+    "lang": "English"
+  },
+  {
+    "id": 3,
+    "title": "Sa Ido",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/DJ_AB_Sa_Ido_Official_Video.mp3",
+    "dur": 178,
+    "lang": "Hausa"
+  },
+  {
+    "id": 4,
+    "title": "Barcelona Pepper Dem",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/DJ_Ab_Barcelona_Pepper_Dem.mp3",
+    "dur": 221,
+    "lang": "English"
+  },
+  {
+    "id": 5,
+    "title": "Basuso",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/DJ_Ab_Basuso__Visualizer.mp3",
+    "dur": 187,
+    "lang": "Hausa"
+  },
+  {
+    "id": 6,
+    "title": "Dan Tata",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/DJ_Ab_Dan_Tata_Lyric_video.mp3",
+    "dur": 243,
+    "lang": "Mixed"
+  },
+  {
+    "id": 7,
+    "title": "Dremo Crossfire",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/DJ_Ab_Dremo_Crossfire_Visualizer.mp3",
+    "dur": 199,
+    "lang": "Mixed"
+  },
+  {
+    "id": 8,
+    "title": "Hassada",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/DJ_Ab_Hassada__Official_Video.mp3",
+    "dur": 210,
+    "lang": "Hausa"
+  },
+  {
+    "id": 9,
+    "title": "Shiga Ya bi jiki",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/DJ_Ab_Shiga_Ya_bi_jiki_Official_Video.mp3",
+    "dur": 166,
+    "lang": "English"
+  },
+  {
+    "id": 10,
+    "title": "Keep Me Safe ft Drinking Master Boyskido",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/Keep_Me_Safe_ft_Drinking_Master_Boyskido.mp3",
+    "dur": 230,
+    "lang": "Hausa"
+  },
+  {
+    "id": 11,
+    "title": "Ki Fada ft Zayn Africa Feezy",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/Ki_Fada_ft_Zayn_Africa_Feezy.mp3",
+    "dur": 180,
+    "lang": "Hausa"
+  },
+  {
+    "id": 12,
+    "title": "Matsala ft B.O.C Madaki",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/Matsala_ft_B.O.C_Madaki_Lyric_Video.mp3",
+    "dur": 180,
+    "lang": "Hausa"
+  },
+  {
+    "id": 13,
+    "title": "YNS Cypher 2025 Chapter 1",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/YNS_Cypher_2025__Chapter_1.mp3",
+    "dur": 180,
+    "lang": "Mixed"
+  },
+  {
+    "id": 14,
+    "title": "Sai Ni",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/dj-ab-Sai_Ni_.mp3",
+    "dur": 180,
+    "lang": "Hausa"
+  },
+  {
+    "id": 15,
+    "title": "The Heisst Skit",
+    "artist": "DJ Ab",
+    "url": "https://cdn.jsdelivr.net/gh/pavecoin/dj-ab@main/dj-ab-The_Heisst_Skit_.mp3",
+    "dur": 180,
+    "lang": "Mixed"
+  }
+]
